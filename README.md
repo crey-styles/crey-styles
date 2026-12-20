@@ -5,80 +5,12 @@
 <br/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=DM+Mono&size=16&pause=1200&color=7CA4CC&center=true&vCenter=true&width=800&lines=Computer+Science+%7C+Software+Engineering;Scalable+Systems+%7C+Modern+Interfaces;Clean+Architecture+%7C+Thoughtful+Design;Curious+Builder.+Deliberate+Engineer." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=DM+Mono&size=16&pause=1200&color=7CA4CC&center=true&vCenter=true&width=800&lines=Computer+Science+%7C+Systems Programming;Scalable+Systems." />
 </p>
 
 <br/>
 
-![GitHub followers](https://img.shields.io/github/followers/crey-styles?style=flat-square&logo=github&labelColor=0d1117&color=1e3a5f&logoColor=7ca4cc)
-&nbsp;
-![GitHub stars](https://img.shields.io/github/stars/crey-styles?style=flat-square&logo=github&labelColor=0d1117&color=1e3a5f&logoColor=7ca4cc)
-&nbsp;
-![Profile views](https://komarev.com/ghpvc/?username=crey-styles&style=flat-square&color=1e3a5f&label=profile+views)
-
 </div>
-
----
-
-<br/>
-
-## About
-
-```typescript
-const armstrong = {
-  mission:
-    "Designing scalable systems, immersive interfaces, and performance-driven digital experiences.",
-
-  interests: [
-    "Software Engineering",
-    "Computer Science",
-    "Artificial Intelligence",
-    "Human-Centered Design",
-    "Interactive Technologies",
-    "Problem Solving"
-  ],
-
-  currentlyExploring: [
-    "Scalable Architectures",
-    "Modern UI Engineering",
-    "Systems Design",
-    "AI-powered Products",
-    "Developer Tooling"
-  ],
-
-  philosophy:
-    "Technology should feel intuitive, efficient, and impactful."
-};
-```
-
-<br/>
-
----
-
-## Tech Ecosystem
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,c,rust,mongodb,mysql,&theme=dark" />
-
-</div>
-
-<br/>
-
----
-
-## Domains of Interest
-
-<div align="center">
-
-| Engineering             | Systems           | Creative        |
-| ----------------------- | ----------------- | --------------- |
-| Software Architecture   | Operating Systems | Creative Coding |
-| Artificial Intelligence | Networking        | Databases       |
-</div>
-
-<br/>
-
 ---
 
 ## GitHub Analytics
@@ -110,33 +42,6 @@ const armstrong = {
 
 ```bash
 Think → Architect → Design → Build → Optimize → Deploy
-```
-
-<br/>
-
----
-
-## Current Objectives
-
-- Building scalable digital products
-- Designing modern, intentional user interfaces
-- Improving engineering workflows and developer tooling
-- Exploring AI systems and intelligent applications
-- Creating immersive, performance-conscious frontend experiences
-
-<br/>
-
----
-
-## Engineering Principles
-
-```
-✦ Scalability First       — Systems should grow without breaking.
-✦ Performance Driven      — Speed is a feature, not an afterthought.
-✦ Systems Thinking        — Understand the whole before the parts.
-✦ Design Consistency      — Coherence earns trust.
-✦ Clean Architecture      — Maintainability is craftsmanship.
-✦ Continuous Improvement  — Ship, learn, iterate.
 ```
 
 <br/>
